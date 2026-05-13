@@ -214,9 +214,6 @@ This project is licensed under the **MIT License** — you're free to use, modif
 
 ---
 
-## Author
-
-Developed by **[Your Name]** — [Your GitHub Profile](https://github.com/YOUR_USERNAME)
 
 ---
 
