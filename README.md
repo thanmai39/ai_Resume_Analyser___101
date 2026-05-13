@@ -15,7 +15,7 @@ AI Resume Analyzer is a web application that compares your resume against any jo
 
 ## 🔗 Live Demo
 
-> 🔗 **Live App:** [Click here to view](#) *(update this link after deploying to Streamlit Cloud)*
+> 🔗 **Live App:** [Click here to view]
 
 ---
 
