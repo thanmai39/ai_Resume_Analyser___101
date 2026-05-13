@@ -1,9 +1,5 @@
-# 📄 AI Resume Analyzer
+# AI Resume Analyzer
 
-![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.35%2B-FF4B4B?logo=streamlit&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o--mini-412991?logo=openai&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
